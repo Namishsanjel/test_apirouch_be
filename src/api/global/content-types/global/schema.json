@@ -46,6 +46,9 @@
         "videos",
         "audios"
       ]
+    },
+    "contactPhone2": {
+      "type": "string"
     }
   }
 }
